@@ -10,6 +10,7 @@
 | Templating system (by default!) | Blade         | Twig                | None                |
 | ORM                             | Eloquent      | Doctrine2           | Active Record (Yii) |
 | Origins                         | US developers | France (SensioLabs) | China developers    |
+| Testing suite        | included | included | included |
 
 ## Common features
 
