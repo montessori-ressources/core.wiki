@@ -14,6 +14,9 @@ Ressources pour démarrer sur Symfony:
 
 Voici les différents écrans attendu sur la version finale de l'application
 
+## Planning
+Un draft du planning en PDF est disponible dans [le répository core](https://github.com/montessori-ressources/core/blob/master/assets/Project%20plan/Montessori%20Ressources.pdf). Les source du projet (accessible dans le même dossier) ont été créée avec le logiciel open source [Project libre](https://sourceforge.net/projects/projectlibre/)
+
 ## Modèle de donnée
 - ClassifiedCard *la nomenclature qui comporte plusieurs images avec texte*
   - Category(one or many?)
