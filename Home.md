@@ -12,7 +12,7 @@ Ressources pour démarrer sur Symfony:
 
 ## Mock-up
 
-Voici les différents écrans attendu sur la version finale de l'application
+Les maquettes du project sont accesible depuis [cette page du wiki](https://github.com/montessori-ressources/core/wiki/Maquettes).
 
 ## Planning
 Un draft du planning en PDF est disponible dans [le répository core](https://github.com/montessori-ressources/core/blob/master/assets/Project%20plan/Montessori%20Ressources.pdf). Les source du projet (accessible dans le même dossier) ont été créée avec le logiciel open source [Project libre](https://sourceforge.net/projects/projectlibre/)
