@@ -1,7 +1,7 @@
 **Montessori-ressources** est un projet d'application internet qui permet à la communauté Montessori de trouver facilement des ressources adaptées.
 
 ## Definition du projet
-- [But du projet](https://github.com/montessori-ressources/core/blob/master/README.md)
+- [[But du projet]]
 
 ## Technique
 - [[Framework]] (Symfony)
