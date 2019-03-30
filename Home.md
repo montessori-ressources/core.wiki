@@ -7,8 +7,8 @@
 - [[Framework]] (Symfony)
 - [[DataModel]]
 
-## Mock-up
-Les maquettes du projet sont accessible depuis [cette page du wiki](https://github.com/montessori-ressources/core/wiki/Maquettes).
+## Maquettes
+Les maquettes du projet sont accessible depuis [[Maquettes]].
 
 ## Organisation
 Un draft du **planning** en PDF est disponible dans [le repository core](https://github.com/montessori-ressources/core/blob/master/assets/Project%20plan/Montessori%20Ressources.pdf). Les source du projet (accessible dans le même dossier) ont été créée avec le logiciel open source [Project libre](https://sourceforge.net/projects/projectlibre/)
