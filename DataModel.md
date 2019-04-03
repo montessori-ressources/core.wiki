@@ -1,3 +1,4 @@
+[Diagramme (Draft)](https://github.com/montessori-ressources/core/blob/master/assets/Data%20model.png)
 - ClassifiedCard *la nomenclature qui comporte plusieurs images avec texte*
   - Category(one or many?)
   - Images (faut il pouvoir ordonner les images ?)
