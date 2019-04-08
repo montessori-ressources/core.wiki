@@ -1,0 +1,2 @@
+- L'application doit être facilement maintenable par des développeurs ayant peu de connaissances techniques.
+- La partie publique doit être SEO friendly
