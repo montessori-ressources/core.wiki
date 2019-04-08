@@ -1,4 +1,11 @@
-**Montessori-ressources** est un projet d'application internet qui permet à la communauté Montessori de trouver facilement des ressources adaptées.
+## Objectifs du projet
+
+L'objectif de ce projet est de rassembler des ressources de qualité en lien avec l'enseignement Montessori. Ces ressources sont proposées gratuitement, mais gérées par une communauté qui garantira la qualité du contenu proposé. Le projet est composé de 3 parties principales pour le moment :
+
+1. Donner accès à une liste de nomenclatures de qualité et contrôlées aux enseignants ou à toutes autres personnes intéressées par la méthode d'éducation Montessori. Ces nomenclatures sont pour des élèves de 9 à 11ans.
+1. Permettre d'accéder à un catalogue de références bibliographiques sur la méthode à toutes personnes l'étudiant ou devant préparer une conférence/exposé sur des sujets traités dans les ouvrages en lien avec la méthodologie.
+1. Permettre de créer des cartes autocorrectives en mathématiques
+
 
 ## Definition du projet
 - [[But du projet]]
