@@ -1,5 +1,5 @@
 ## Glossaire
-- Carte de nomenclature : Le but des cartes de nomenclatures est d'accroître le vocabulaire, de perfectionner la diction et c'est un tremplin pour la conversation. Plus indirectement, cela permet le perfectionnement des capacités : d’attention, d’observation, de concentration, de mémoire et d’ouverture à la culture. [1] (#ref-1).
+- Carte de nomenclature : Le but des cartes de nomenclatures est d'accroître le vocabulaire, de perfectionner la diction et c'est un tremplin pour la conversation. Plus indirectement, cela permet le perfectionnement des capacités : d’attention, d’observation, de concentration, de mémoire et d’ouverture à la culture. [1](#ref-1).
 
 ## Références
 
