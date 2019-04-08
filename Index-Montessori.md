@@ -7,4 +7,7 @@
 
 ## Niveaux de référence
 
-A. Ouvrage complet sur le sujet B. Chapitre complet sur le sujet C. Sujet traité de façon significative dans un (ou quelques) paragraphe D. Mention ou sujet abordé brièvement
+A. Ouvrage complet sur le sujet 
+A. Chapitre complet sur le sujet 
+A. Sujet traité de façon significative dans un (ou quelques) paragraphe 
+A. Mention ou sujet abordé brièvement
