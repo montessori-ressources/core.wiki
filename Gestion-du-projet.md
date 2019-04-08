@@ -1,0 +1,3 @@
+- Une version minimal du projet, permettant de s'authentifier et de créer des nomenclatures doit être disponible pour le **1er Juillet 2019**
+- Toutes les tâches du projet sont définie dans la partie [Project]()
+-Toutes les discussions liée au projet sont stockées dans le [team du projet]()
