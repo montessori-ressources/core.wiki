@@ -24,3 +24,22 @@ Parfois, on a l'image principale colorée (ex. : volcans avec les couleurs natur
 - Une page titre avec le nom de la nomenclature.
 - Une double page pour chaque image avec l'image à gauche, et à droite le texte complet et le nom en haut en gras (titre)
 - une page arrière (couverture arrière) vide avec la licence en petit dans un coin.
+
+## Fonctionalités
+
+- Géneration de PDF téléchargeables en différents formats : A4, US Letter.
+-  Recherche de nomenclature (Categorization/Classification à définir)
+- Utiliser une police non cursive neutre, paramétrable facilement à l'avenir.
+- Volume initial de nomenclatures ~100 nomenclatures, objectif de 500 dans l'année
+- Possibilité de définir des favoris
+- Signaler une nomenclature (c.-à-d. problème de droits sur les images ou contenu inapproprié)
+
+### Téléversement des nomenclatures
+
+- Pas plus de 20 images par nomenclature
+- Minimum 4 images par nomenclature
+- les cartes de la nomenclature font 14 cm x 14 cm.
+- Les étiquettes font 14 cm x 2,5 cm.
+- Les images téléversées seront en licence Creative Common.
+- Texte en pied de page des PDF (TBC) : Illustrations téléchargées par ____
+- Offrir l’option de cartes plus petites pour en mettre 4 par feuille
