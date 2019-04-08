@@ -12,7 +12,7 @@ C'est la même image plusieurs fois, mais chacune met une partie en évidence en
 
 Parfois, on a l'image principale colorée (ex. : volcans avec les couleurs naturelles) puis la même image en noir et blanc, mais avec chaque partie nommée en rouge pour les autres.
 
-## Niveaux de difficulté (à choisir à l'exportation avec une liste déroulante) :
+### Niveaux de difficulté (à choisir à l'exportation avec une liste déroulante) :
 
 1. **Prélecteur avec association d'un objet** : 1 carte par image avec l'image uniquement.
 1. **Prélecteur avec association d'images** : 2 cartes par image avec l'image uniquement.
