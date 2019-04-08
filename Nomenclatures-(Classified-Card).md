@@ -4,7 +4,7 @@ Deux catégories de nomenclatures : Nomenclature simple, et Nomenclature Scienti
 
 ### Nomenclature simple
 
-1. Chaque image représente un autre mot, les mots sont d'une même catégorie (ex. : les sortes de camions). 
+Chaque image représente un autre mot, les mots sont d'une même catégorie (ex. : les sortes de camions). 
 
 ### Nomenclature scientifique
 
