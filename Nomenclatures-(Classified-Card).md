@@ -8,9 +8,9 @@ Chaque image représente un autre mot, les mots sont d'une même catégorie (ex.
 
 ### Nomenclature scientifique
 
-C'est la même image plusieurs fois, mais chacune met une partie en évidence en la mettant en couleur (habituellement rouge).
+- C'est la même image plusieurs fois, mais chacune met une partie en évidence en la mettant en couleur (habituellement rouge).
 
-Parfois, on a l'image principale colorée (ex. : volcans avec les couleurs naturelles) puis la même image en noir et blanc, mais avec chaque partie nommée en rouge pour les autres.
+- Parfois, on a l'image principale colorée (ex. : volcans avec les couleurs naturelles) puis la même image en noir et blanc, mais avec chaque partie nommée en rouge pour les autres.
 
 ### Niveaux de difficulté (à choisir à l'exportation avec une liste déroulante) :
 
