@@ -8,16 +8,16 @@ L'objectif de ce projet est de rassembler des ressources de qualité en lien ave
 
 
 ## Definition du projet
-- [[But du projet]]
+- [[0. But du projet]]
 
 ## Technique
-- [[Framework]] (Symfony)
-- [[DataModel]]
+- [[2.1. DataModel]]
+- [[2.2. Framework]] (Symfony)
 
 ## Maquettes
-Les maquettes du projet sont accessible depuis [[Maquettes]].
+Les maquettes du projet sont accessible depuis [[2.3. Maquettes]].
 
 ## Organisation
 Un draft du **planning** en PDF est disponible dans [le repository core](https://github.com/montessori-ressources/core/blob/master/assets/Project%20plan/Montessori%20Ressources.pdf). Les source du projet (accessible dans le même dossier) ont été créée avec le logiciel open source [Project libre](https://sourceforge.net/projects/projectlibre/)
 
-Les minutes des réunions sont consignées dans la page [[Meetings]]. On peut aussi y placer les questions ouvertes et l'ordre du jour des prochaines réunions.
+Les minutes des réunions sont consignées dans la page [[5.0. Meetings]]. On peut aussi y placer les questions ouvertes et l'ordre du jour des prochaines réunions.
